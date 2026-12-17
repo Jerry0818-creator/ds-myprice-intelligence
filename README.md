@@ -16,7 +16,6 @@ This project prioritises reliable data analysis over machine learning model deve
 ```text
 ds-myprice-intelligence/
 │
-├── .env
 ├── .env.example
 ├── .gitignore
 ├── CMakeLists.txt
