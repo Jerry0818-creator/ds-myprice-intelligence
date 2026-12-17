@@ -1,7 +1,19 @@
-# ds-01 : myprice-intelligence
-The main objective to build an open-source C++ data analytics engine that processes Malaysian food price data, identifies unusual price movements, compares prices across states, and generates statistical insights to help people understand the cost of living in Malaysia, isn't to build machine learning model. It's to demonstrate that I can turn raw data into reliable, useful information using c++
 
-directory layout:
+# MYPrice Intelligence
+
+> A C++26-based data analytics engine for analysing Malaysian food prices, identifying unusual price movements, and comparing regional price trends.
+
+## Overview
+
+MYPrice Intelligence is an individual open-source project focused on transforming raw Malaysian food price data into meaningful statistical insights.
+
+The objective is to demonstrate practical data processing, statistical analysis, algorithm implementation, and software engineering using modern C++.
+
+This project prioritises reliable data analysis over machine learning model development.
+
+## Project Structure
+
+```text
 ds-myprice-intelligence/
 │
 ├── .env
@@ -31,21 +43,49 @@ ds-myprice-intelligence/
 │       ├── CMakeLists.txt
 │       ├── include/
 │       │   └── myprice/
-│       │       ├── price_record.hpp
-│       │       ├── csv_reader.hpp
-│       │       ├── statistics.hpp
-│       │       └── anomaly_detector.hpp
-│       │
 │       └── src/
-│           ├── csv_reader.cpp
-│           ├── statistics.cpp
-│           └── anomaly_detector.cpp
 │
 ├── tests/
-│   └── test_statistics.cpp
 │
 ├── docs/
 │   ├── architecture.md
 │   └── methodology.md
 │
 └── reports/
+```
+
+## Core Objectives
+
+- Data ingestion and CSV processing
+- Data validation and cleaning
+- Descriptive statistical analysis
+- Geographical price comparison
+- Statistical anomaly detection
+- Reproducible analytical reporting
+
+## Technology Stack
+
+| Component | Technology |
+|---|---|
+| Programming Language | C++ |
+| Language Standard | C++26 |
+| Build System | CMake |
+| Version Control | Git |
+| Data Format | CSV |
+| Standard Library | C++ STL |
+
+## Development Principles
+
+1. Separation of responsibilities.
+2. Explicit input and output contracts.
+3. Reliable error handling.
+4. Testable and maintainable components.
+5. Performance measured through benchmarks.
+
+## Project Status
+
+🚧 Currently under development.
+
+## License
+
+MIT License
