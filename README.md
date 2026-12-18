@@ -87,7 +87,7 @@ ds-myprice-intelligence/
 3. lookip_premise : https://data.gov.my/data-catalogue/lookup_premise
 
 ## Database:
-DuckDB
+DuckDB EDA
 
 <img width="1912" height="801" alt="image" src="https://github.com/user-attachments/assets/48e29629-30cd-4aed-b698-cc52b9e4769c" />
 
