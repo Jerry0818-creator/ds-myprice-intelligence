@@ -90,7 +90,11 @@ ds-myprice-intelligence/
 DuckDB EDA
 
 <img width="1912" height="801" alt="image" src="https://github.com/user-attachments/assets/48e29629-30cd-4aed-b698-cc52b9e4769c" />
-<img width="1912" height="860" alt="image" src="https://github.com/user-attachments/assets/cca130e5-cfe5-4307-a511-d07eeaa28327" />
+2022-11 price : 
+<img width="1912" height="860" alt="image" src="https://github.com/user-attachments/assets/50ca6c97-d137-4575-a53b-ee494a31ef06" />
+2026-11 price :
+<img width="1912" height="860" alt="image" src="https://github.com/user-attachments/assets/cef75779-845f-495a-a290-ca772274eea6" />
+
 
 
 ## Project Status
