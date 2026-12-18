@@ -81,6 +81,14 @@ ds-myprice-intelligence/
 4. Testable and maintainable components.
 5. Performance measured through benchmarks.
 
+## Raw data: At data/raw/csv/
+1. price catcher (2022-2026,11): https://open.dosm.gov.my/data-catalogue/pricecatcher 
+2. lookup_item : https://data.gov.my/data-catalogue/lookup_item
+3. lookip_premise : https://data.gov.my/data-catalogue/lookup_premise
+
+## Database:
+DuckDB
+
 ## Project Status
 
 🚧 Currently under development.
