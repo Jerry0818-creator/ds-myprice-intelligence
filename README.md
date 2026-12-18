@@ -89,6 +89,9 @@ ds-myprice-intelligence/
 ## Database:
 DuckDB
 
+<img width="1912" height="801" alt="image" src="https://github.com/user-attachments/assets/48e29629-30cd-4aed-b698-cc52b9e4769c" />
+
+
 ## Project Status
 
 🚧 Currently under development.
