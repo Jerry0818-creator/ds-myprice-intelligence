@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.28)
+project(ds-myprice-intelligence LANGUAGES CXX)
+set(CMAKE_CXX_LANGUAGES 26)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS ON)
+add_subdirectory(apps)
+add_subdirectory(packages)
